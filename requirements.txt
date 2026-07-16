@@ -1,0 +1,3 @@
+# Only needed to make *real* Anthropic API calls. The library, the CLI's
+# `--mock` mode, and the entire test suite run with the standard library alone.
+anthropic>=0.40.0
